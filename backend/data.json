@@ -1,0 +1,266 @@
+{
+  "users": [
+    {
+      "id": "u-police-1",
+      "name": "Inspector Rajesh Rao",
+      "email": "police@shivamogga.gov.in",
+      "passwordHash": "$2a$10$t7W1wQl4fsKHMdoJ616fzuf9NGYohPXn9GxmMiTOUhY2gBqFgLtBK",
+      "role": "police",
+      "phone": "9448010001",
+      "badgeId": "KA14-POL-01",
+      "createdAt": "2026-12-30T02:01:35.241Z"
+    },
+    {
+      "id": "u-driver-1",
+      "name": "Ramesh Gowda",
+      "email": "ramesh@auto.in",
+      "passwordHash": "$2a$10$ikX/wKg1sR6CnjJSM4layee59Ry0ehsh/3j4v7cH8Etjz9TM1ytrm",
+      "role": "driver",
+      "phone": "9845011223",
+      "vehicleNo": "KA-14-A-4521",
+      "licenseNo": "KA14-2019004521",
+      "badgeNo": "KA14-AUTO-101",
+      "status": "approved",
+      "verified": true,
+      "standId": "stand-1",
+      "lat": 13.9325,
+      "lng": 75.5681,
+      "available": true,
+      "documents": {
+        "combinedPdf": null,
+        "dl": "sample-dl.pdf",
+        "rc": "sample-rc.pdf",
+        "insurance": "sample-ins.pdf",
+        "permit": "sample-permit.pdf"
+      },
+      "createdAt": "2026-12-30T02:01:35.316Z"
+    },
+    {
+      "id": "u-driver-2",
+      "name": "Suresh Naik",
+      "email": "suresh@auto.in",
+      "passwordHash": "$2a$10$b9VKKV3sWVgLyYs6A6s1gO5GdfHPza9r/Iizi9PlnL49NbmLQs.3m",
+      "role": "driver",
+      "phone": "9845099887",
+      "vehicleNo": "KA-14-B-7812",
+      "licenseNo": "KA14-2021007812",
+      "badgeNo": null,
+      "status": "pending",
+      "verified": false,
+      "standId": "stand-2",
+      "lat": 13.9397,
+      "lng": 75.5736,
+      "available": false,
+      "documents": {
+        "combinedPdf": null,
+        "dl": null,
+        "rc": null,
+        "insurance": null,
+        "permit": null
+      },
+      "createdAt": "2026-12-30T02:01:35.390Z"
+    },
+    {
+      "id": "u-pass-1",
+      "name": "Ananya Kulkarni",
+      "email": "ananya@user.in",
+      "passwordHash": "$2a$10$czvE6c3Q6HDH5JU.p9ihXuvvYqljYBiBKljBnu.Qd1fFs6GSUjZOu",
+      "role": "passenger",
+      "phone": "9900123456",
+      "createdAt": "2026-12-30T02:01:35.464Z"
+    },
+    {
+      "id": "u-driver-94ac19",
+      "name": "bhuhjbss",
+      "email": "ramesh1@auto.in",
+      "passwordHash": "$2a$10$GUO8/5Nn20NN.e6ZwKYqceszBbdahADuGIs5.fRGuNpcWdxFVaUlW",
+      "role": "driver",
+      "phone": "54164643",
+      "createdAt": "2026-12-30T02:01:43.228Z",
+      "vehicleNo": "skjhf546876",
+      "licenseNo": "hi4676",
+      "badgeNo": "kjerhoi575",
+      "status": "approved",
+      "verified": true,
+      "rejectionReason": null,
+      "withdrawalReason": null,
+      "standId": "stand-1",
+      "lat": 13.9325,
+      "lng": 75.5681,
+      "available": false,
+      "uploadMode": "combined",
+      "documents": {
+        "combinedDoc": {
+          "filename": "1798596103132-fa5428-ps06_mock_test_documents_7pages-v2.pdf",
+          "originalName": "ps06_mock_test_documents_7pages-v2.pdf",
+          "mimeType": "application/pdf",
+          "url": "/uploads/1798596103132-fa5428-ps06_mock_test_documents_7pages-v2.pdf",
+          "uploadedAt": "2026-12-30T02:01:43.228Z"
+        },
+        "idProof": null,
+        "badgeDoc": null,
+        "dl": null,
+        "rc": null,
+        "policeVerification": null
+      }
+    }
+  ],
+  "stands": [
+    {
+      "id": "stand-1",
+      "name": "KSRTC City Bus Stand",
+      "lat": 13.9325,
+      "lng": 75.5681,
+      "code": "KSRTC"
+    },
+    {
+      "id": "stand-2",
+      "name": "Shivamogga Railway Station",
+      "lat": 13.9397,
+      "lng": 75.5736,
+      "code": "SMET"
+    },
+    {
+      "id": "stand-3",
+      "name": "McGann District Hospital",
+      "lat": 13.9344,
+      "lng": 75.5772,
+      "code": "MCGN"
+    },
+    {
+      "id": "stand-4",
+      "name": "Kuvempu University Campus",
+      "lat": 13.7336,
+      "lng": 75.6295,
+      "code": "KUV"
+    },
+    {
+      "id": "stand-5",
+      "name": "Sahyadri Science College",
+      "lat": 13.9301,
+      "lng": 75.5815,
+      "code": "SSCC"
+    },
+    {
+      "id": "stand-6",
+      "name": "Gopi Circle (City Center)",
+      "lat": 13.931,
+      "lng": 75.5698,
+      "code": "GOPI"
+    }
+  ],
+  "fareRules": {
+    "baseFare": 36,
+    "baseKm": 2,
+    "perKmRate": 18,
+    "nightMultiplier": 1.5,
+    "nightStartHour": 22,
+    "nightEndHour": 5,
+    "waitingPer15Min": 10,
+    "luggageExtra": 15,
+    "updatedBy": "Inspector Rajesh Rao",
+    "updatedAt": "2026-12-30T02:01:35.464Z"
+  },
+  "fareAuditLogs": [
+    {
+      "id": "audit-1",
+      "changedBy": "Inspector Rajesh Rao",
+      "note": "Initial RTA KA-14 locked fare rules configured",
+      "rules": {
+        "baseFare": 36,
+        "baseKm": 2,
+        "perKmRate": 18,
+        "nightMultiplier": 1.5
+      },
+      "timestamp": "2026-12-30T02:01:35.464Z"
+    }
+  ],
+  "rides": [
+    {
+      "id": "RIDE-EC14D1",
+      "passengerId": "u-pass-1",
+      "passengerName": "Ananya Kulkarni",
+      "driverId": "u-driver-1",
+      "driverName": "Ramesh Gowda",
+      "vehicleNo": "KA-14-A-4521",
+      "pickupName": "KSRTC City Bus Stand",
+      "pickupLat": 13.9325,
+      "pickupLng": 75.5681,
+      "dropName": "Shivamogga Railway Station",
+      "dropLat": 13.9397,
+      "dropLng": 75.5736,
+      "fare": {
+        "distanceKm": 2.17,
+        "baseFare": 36,
+        "extraKm": 0.17,
+        "waitingCharge": 0,
+        "luggageCharge": 0,
+        "isNight": false,
+        "nightMultiplier": 1,
+        "totalFare": 39,
+        "passengers": 1,
+        "perPersonFare": 39
+      },
+      "status": "ongoing",
+      "createdAt": "2026-12-30T02:03:33.607Z",
+      "badgeNo": "KA14-AUTO-101",
+      "acceptedAt": "2026-12-30T02:03:55.536Z",
+      "updatedAt": "2026-12-30T02:06:12.037Z"
+    },
+    {
+      "id": "RIDE-54E322",
+      "passengerId": "u-pass-1",
+      "passengerName": "Ananya Kulkarni",
+      "driverId": null,
+      "driverName": null,
+      "vehicleNo": null,
+      "pickupName": "KSRTC City Bus Stand",
+      "pickupLat": 13.9325,
+      "pickupLng": 75.5681,
+      "dropName": "Shivamogga Railway Station",
+      "dropLat": 13.9397,
+      "dropLng": 75.5736,
+      "fare": {
+        "distanceKm": 2.17,
+        "baseFare": 36,
+        "extraKm": 0.17,
+        "waitingCharge": 0,
+        "luggageCharge": 0,
+        "isNight": false,
+        "nightMultiplier": 1,
+        "totalFare": 39,
+        "passengers": 1,
+        "perPersonFare": 39
+      },
+      "status": "requested",
+      "createdAt": "2026-12-30T02:03:29.993Z"
+    }
+  ],
+  "complaints": [],
+  "sosAlerts": [
+    {
+      "id": "SOS-112ACD",
+      "userId": "u-pass-1",
+      "userName": "Ananya Kulkarni",
+      "role": "passenger",
+      "rideId": null,
+      "lat": 13.9325,
+      "lng": 75.5681,
+      "message": "Emergency SOS triggered by passenger Ananya Kulkarni",
+      "status": "active",
+      "createdAt": "2026-12-30T02:04:13.334Z"
+    },
+    {
+      "id": "SOS-1414CA",
+      "userId": "u-pass-1",
+      "userName": "Ananya Kulkarni",
+      "role": "passenger",
+      "rideId": null,
+      "lat": 13.9325,
+      "lng": 75.5681,
+      "message": "Emergency SOS triggered by passenger Ananya Kulkarni",
+      "status": "active",
+      "createdAt": "2026-12-30T02:04:06.540Z"
+    }
+  ]
+}
